@@ -1,0 +1,12 @@
+site_name: Стайлгайд документации Tilda Publishing
+theme:
+  name: material
+  language: ru
+
+nav:
+  - Главная: index.md
+  - Тон и стиль общения: tone-of-voice.md
+  - Структура и заголовки: structure.md
+  - Оформление интерфейса и текста: formatting.md
+  - Терминология и типографика: terminology.md
+  - Работа со скриншотами: media.md
